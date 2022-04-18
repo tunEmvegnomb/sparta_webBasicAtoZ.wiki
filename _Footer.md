@@ -1,0 +1,1 @@
+[팀 올드보이 규칙](https://github.com/tunEmvegnomb/sparta_webBasicAtoZ/wiki/%ED%8C%80-%EC%98%AC%EB%93%9C%EB%B3%B4%EC%9D%B4-%EA%B7%9C%EC%B9%99)
