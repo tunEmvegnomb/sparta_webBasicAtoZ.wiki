@@ -3,3 +3,6 @@
 
 
 [김하진님 개발일지](https://github.com/tunEmvegnomb/sparta_webBasicAtoZ/wiki/%EA%B9%80%ED%95%98%EC%A7%84-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)  
+
+
+[이민기님 개발일지](https://github.com/tunEmvegnomb/sparta_webBasicAtoZ/wiki/%EC%9D%B4%EB%AF%BC%EA%B8%B0-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)  
